@@ -23,9 +23,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <!-- 26.4 is still an experimental/alpha Paper release as of Dec 2026.
-                 If your server runs the stable 26.3 release instead, use [26.3.build,) here. -->
-            <version>[26.4.build,)</version>
+            <version>[26.3.build,)</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
