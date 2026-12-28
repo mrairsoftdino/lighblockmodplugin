@@ -1,0 +1,32 @@
+name: LightBlocks
+version: 1.0.0
+main: com.itzdino.lightblocks.LightBlocksPlugin
+api-version: '26.4'
+author: Itz_dino_
+description: Gives survival players access to light blocks with an admin-configurable limit, plus an admin tool to recover placed light blocks.
+
+commands:
+  lightblock:
+    description: Get a light block (counts toward your limit).
+    usage: /lightblock
+    aliases: [lb]
+  lightblocklimit:
+    description: Open the admin GUI to set the global light block limit and glow duration.
+    usage: /lightblocklimit
+    permission: lightblocks.admin
+  lighttool:
+    description: Get the special tool used to break and recover light blocks.
+    usage: /lighttool
+    permission: lightblocks.admin
+  lightblockshow:
+    description: Briefly glow-highlight all of your own placed light blocks.
+    usage: /lightblockshow
+    aliases: [lbshow]
+
+permissions:
+  lightblocks.use:
+    description: Allows getting a light block via /lightblock.
+    default: true
+  lightblocks.admin:
+    description: Allows setting the global light block limit and using the recovery tool.
+    default: op

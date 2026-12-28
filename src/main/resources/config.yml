@@ -1,0 +1,9 @@
+# The maximum number of light blocks each player may have out (given via
+# /lightblock plus currently placed) at the same time. Change it in-game
+# with /lightblocklimit (requires the lightblocks.admin permission), or
+# edit this value directly and run /reload or restart the server.
+global-limit: 3
+
+# How many seconds /lightblockshow glows a player's own placed light blocks for.
+# Also changeable in-game via /lightblocklimit (same GUI, second row).
+glow-duration-seconds: 5
