@@ -1,7 +1,7 @@
 name: LightBlocks
 version: 1.0.0
 main: com.itzdino.lightblocks.LightBlocksPlugin
-api-version: '26.4'
+api-version: '26.3'
 author: Itz_dino_
 description: Gives survival players access to light blocks with an admin-configurable limit, plus an admin tool to recover placed light blocks.
 
